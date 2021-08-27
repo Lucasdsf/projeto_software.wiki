@@ -17,11 +17,11 @@ e iniciante nos conceitos de banco de dados e estrutura de dados
 Inglês intermediário/avançado
 
 
-# **Nome:** Aninha Fofa
+# **Nome:** Ana Cecília Barbosa Alves
 
 ### Bacharelado Ciência da Computação na UPM 2020-2023
-### Profissão: Desenvolvedora Mobile
+### Profissão: Estagiária de desenvolvimento mobile
 #
-#### **Competências:** Conhecimentos em algumas linguagens de programação (Python, C++/C e JS)
-e iniciante nos conceitos de banco de dados e estrutura de dados
+#### **Competências:** Conhecimentos em algumas linguagens de programação (Python, C++/C, Dart e Kotlin)
+e iniciante nos conceitos de banco de dados, estrutura de dados e computação na nuvem
 Inglês avançado
