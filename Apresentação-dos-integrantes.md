@@ -15,3 +15,13 @@ Inglês avançado
 #### **Competências:** Conhecimentos em algumas linguagens de programação (Python, C++/C e JS)
 e iniciante nos conceitos de banco de dados e estrutura de dados
 Inglês intermediário/avançado
+
+
+# **Nome:** Aninha Fofa
+
+### Bacharelado Ciência da Computação na UPM 2020-2023
+### Profissão: Desenvolvedora Mobile
+#
+#### **Competências:** Conhecimentos em algumas linguagens de programação (Python, C++/C e JS)
+e iniciante nos conceitos de banco de dados e estrutura de dados
+Inglês avançado
