@@ -8,6 +8,7 @@ Um app - multiplataforma - que possibilita com um simples clique, solicitar um d
 O primeiro passo para as entregas mais velozes já vistas, é baixar nosso app, realizar o cadastro e solicitar o seu drone. 
 
 Nos preocupamos com :
+
     → Agendamento e pontualidade das nossas entregas;
 
     → Qualidade dos nossos drones;
