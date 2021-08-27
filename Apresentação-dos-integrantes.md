@@ -14,6 +14,7 @@ Inglês avançado
 #
 #### **Competências:** Conhecimentos em algumas linguagens de programação (Python, C++/C e JS)
 e iniciante nos conceitos de banco de dados e estrutura de dados
+#
 Inglês intermediário/avançado
 
 
@@ -24,4 +25,5 @@ Inglês intermediário/avançado
 #
 #### **Competências:** Conhecimentos em algumas linguagens de programação (Python, C++/C, Dart e Kotlin)
 e iniciante nos conceitos de banco de dados, estrutura de dados e computação na nuvem
+#
 Inglês avançado
