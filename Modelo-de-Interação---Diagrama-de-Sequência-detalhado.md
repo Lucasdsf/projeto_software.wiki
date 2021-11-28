@@ -1,1 +1,2 @@
+![imagem](https://github.com/Lucasdsf/projeto_software/blob/main/Modelo%20de%20Intera%C3%A7%C3%A3o%20-%20Diagrama%20de%20Sequ%C3%AAncia%20detalhado%20Dinheiro.png?raw=true)
 ![imagem](https://github.com/Lucasdsf/projeto_software/blob/main/Modelo_de_Interacao_-_Diagrama_de_Sequencia_detalhado_Produto_usado%20(1).png?raw=true)
